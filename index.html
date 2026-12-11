@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="background-glow"></div>
+
+  <main class="container">
+
+    <header>
+      <h1>NEON <span>TIC TAC TOE</span></h1>
+      <p class="subtitle">Challenge your mind. Own the board.</p>
+    </header>
+
+    <!-- HOME SCREEN -->
+    <section id="homeScreen" class="screen">
+      <div class="panel">
+        <h2>Start Your Game</h2>
+
+        <label for="playerOne">Player 1 Name (X)</label>
+        <input id="playerOne" type="text" placeholder="Enter player 1 name" maxlength="15">
+
+        <label for="gameMode">Select Game Mode</label>
+        <select id="gameMode">
+          <option value="computer">Player vs Computer</option>
+          <option value="multiplayer">Two Player Multiplayer</option>
+        </select>
+
+        <div id="playerTwoGroup">
+          <label for="playerTwo">Player 2 Name (O)</label>
+          <input id="playerTwo" type="text" placeholder="Enter player 2 name" maxlength="15">
+        </div>
+
+        <div id="difficultyGroup">
+          <label for="difficulty">Computer Difficulty</label>
+          <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+        </div>
+
+        <button id="startBtn" class="primary-btn">START GAME</button>
+      </div>
+    </section>
+
+    <!-- GAME SCREEN -->
+    <section id="gameScreen" class="screen hidden">
+
+      <div class="scoreboard">
+        <div class="score-card">
+          <span id="scoreNameX">Player 1 (X)</span>
+          <strong id="scoreX">0</strong>
+        </div>
+
+        <div class="score-card draw-card">
+          <span>Draws</span>
+          <strong id="drawScore">0</strong>
+        </div>
+
+        <div class="score-card">
+          <span id="scoreNameO">Player 2 (O)</span>
+          <strong id="scoreO">0</strong>
+        </div>
+      </div>
+
+      <div class="turn-box">
+        <p id="turnText">Player 1's Turn</p>
+        <p id="statusText">Choose a square to play</p>
+      </div>
+
+      <div class="board" id="board">
+        <button class="cell" data-index="0" aria-label="Cell 1"></button>
+        <button class="cell" data-index="1" aria-label="Cell 2"></button>
+        <button class="cell" data-index="2" aria-label="Cell 3"></button>
+        <button class="cell" data-index="3" aria-label="Cell 4"></button>
+        <button class="cell" data-index="4" aria-label="Cell 5"></button>
+        <button class="cell" data-index="5" aria-label="Cell 6"></button>
+        <button class="cell" data-index="6" aria-label="Cell 7"></button>
+        <button class="cell" data-index="7" aria-label="Cell 8"></button>
+        <button class="cell" data-index="8" aria-label="Cell 9"></button>
+      </div>
+
+      <div id="resultMessage" class="result-message hidden"></div>
+
+      <div class="game-buttons">
+        <button id="restartBtn" class="secondary-btn">RESTART ROUND</button>
+        <button id="homeBtn" class="secondary-btn">HOME</button>
+      </div>
+
+    </section>
+
+    <!-- RESULT SCREEN -->
+    <section id="resultScreen" class="screen hidden">
+      <div class="panel result-panel">
+        <div id="resultIcon" class="result-icon">🏆</div>
+        <h2 id="finalTitle">YOU WIN!</h2>
+        <p id="finalMessage">Amazing performance!</p>
+
+        <div class="final-score">
+          <span id="finalScoreX">Player 1: 0</span>
+          <span id="finalScoreO">Player 2: 0</span>
+          <span id="finalDraws">Draws: 0</span>
+        </div>
+
+        <button id="playAgainBtn" class="primary-btn">PLAY AGAIN</button>
+        <button id="resultHomeBtn" class="secondary-btn">MAIN MENU</button>
+      </div>
+    </section>
+
+    <footer>© 2026 Neon Tic Tac Toe | Arcade Edition</footer>
+
+  </main>
+
+  <div id="confettiLayer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
